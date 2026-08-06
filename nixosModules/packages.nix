@@ -119,6 +119,7 @@
     prismlauncher
     worldpainter
     xonotic
+    vintagestory
     supertux
     supertuxkart
     ryubing
