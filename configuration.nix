@@ -13,6 +13,10 @@
 
       ./nixosModules/home-manager.nix
     ];
+    nixpkgs.config.permittedInsecurePackages =
+      [
+        "electron-41.10.7"
+      ];
   nix =
   {
   	settings =

@@ -23,6 +23,7 @@
     pkgs.home-manager
     #
     # Basic Utilities
+    linuxKernel.packages.linux_zen.virtualboxGuestAdditions
     framework-tool
     wineWowPackages.waylandFull
     kdePackages.plasma-integration
@@ -63,7 +64,7 @@
     gparted
     thunderbird-esr
     simplex-chat-desktop
-    pidgin
+    # pidgin
     mumble
     mumble_overlay
     #
@@ -112,6 +113,8 @@
     /* Content */
 	# music app here
     koodo-reader
+    sigil
+    pageedit
     steam
     adwsteamgtk
     r2modman
@@ -122,6 +125,9 @@
     vintagestory
     supertux
     supertuxkart
+    vmware-workstation
+    virtualbox
+	virtualboxKvm
     ryubing
     eden
     cemu
@@ -133,7 +139,13 @@
     syncthing
     ghidra
     handbrake
-    (callPackage ./packages/vanilla/default.nix { })
+    kdePackages.kdenlive
+    cine
+    mpv
+    haruna
+    celluloid
+    vlc
+    # (callPackage ./packages/vanilla/default.nix { })
     android-tools
     usbutils
   ];
