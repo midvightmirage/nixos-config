@@ -41,6 +41,8 @@
     jprofiler
     unrar
     #
+    libdecor
+    dotnet-sdk_10
     libreoffice-collabora
     collabora-online
     libreoffice-qt
@@ -120,6 +122,7 @@
     r2modman
     protonup-qt
     prismlauncher
+    modrinth-app
     worldpainter
     xonotic
     vintagestory
@@ -148,6 +151,7 @@
     # (callPackage ./packages/vanilla/default.nix { })
     android-tools
     usbutils
+    localsend
   ];
 
   programs =
