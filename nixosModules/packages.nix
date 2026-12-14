@@ -21,8 +21,9 @@
   [
     xppen_3
     pkgs.home-manager
-    #
+    #letmepush2
     # Basic Utilities
+    linuxKernel.packages.linux_zen.virtualboxGuestAdditions
     framework-tool
     wineWowPackages.waylandFull
     kdePackages.plasma-integration
@@ -40,6 +41,8 @@
     jprofiler
     unrar
     #
+    libdecor
+    dotnet-sdk_10
     libreoffice-collabora
     collabora-online
     libreoffice-qt
@@ -63,7 +66,7 @@
     gparted
     thunderbird-esr
     simplex-chat-desktop
-    pidgin
+    # pidgin
     mumble
     mumble_overlay
     #
@@ -112,15 +115,22 @@
     /* Content */
 	# music app here
     koodo-reader
+    sigil
+    pageedit
     steam
     adwsteamgtk
     r2modman
     protonup-qt
     prismlauncher
+    modrinth-app
     worldpainter
     xonotic
+    vintagestory
     supertux
     supertuxkart
+    vmware-workstation
+    virtualbox
+	virtualboxKvm
     ryubing
     eden
     cemu
@@ -132,9 +142,16 @@
     syncthing
     ghidra
     handbrake
-    (callPackage ./packages/vanilla/default.nix { })
+    kdePackages.kdenlive
+    cine
+    mpv
+    haruna
+    celluloid
+    vlc
+    # (callPackage ./packages/vanilla/default.nix { })
     android-tools
     usbutils
+    localsend
   ];
 
   programs =
